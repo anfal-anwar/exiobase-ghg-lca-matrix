@@ -1,0 +1,201 @@
+product,sector
+Paddy rice,Agriculture and mining
+Wheat,Agriculture and mining
+Cereal grains nec,Agriculture and mining
+"Vegetables, fruit, nuts",Agriculture and mining
+Oil seeds,Agriculture and mining
+"Sugar cane, sugar beet",Agriculture and mining
+Plant-based fibers,Agriculture and mining
+Crops nec,Agriculture and mining
+Cattle,Agriculture and mining
+Pigs,Agriculture and mining
+Poultry,Agriculture and mining
+Meat animals nec,Agriculture and mining
+Animal products nec,Agriculture and mining
+Raw milk,Agriculture and mining
+"Wool, silk-worm cocoons",Agriculture and mining
+Manure (conventional treatment),Agriculture and mining
+Manure (biogas treatment),Agriculture and mining
+"Products of forestry, logging and related services (02)",Agriculture and mining
+Fish and other fishing products; services incidental of fishing (05),Agriculture and mining
+Anthracite,Energy supply
+Coking Coal,Energy supply
+Other Bituminous Coal,Energy supply
+Sub-Bituminous Coal,Energy supply
+Patent Fuel,Energy supply
+Lignite/Brown Coal,Energy supply
+BKB/Peat Briquettes,Energy supply
+Peat,Energy supply
+"Crude petroleum and services related to crude oil extraction, excluding surveying",Energy supply
+"Natural gas and services related to natural gas extraction, excluding surveying",Energy supply
+Natural Gas Liquids,Energy supply
+Other Hydrocarbons,Energy supply
+Uranium and thorium ores (12),Agriculture and mining
+Iron ores,Agriculture and mining
+Copper ores and concentrates,Agriculture and mining
+Nickel ores and concentrates,Agriculture and mining
+Aluminium ores and concentrates,Agriculture and mining
+Precious metal ores and concentrates,Agriculture and mining
+"Lead, zinc and tin ores and concentrates",Agriculture and mining
+Other non-ferrous metal ores and concentrates,Agriculture and mining
+Stone,Agriculture and mining
+Sand and clay,Agriculture and mining
+"Chemical and fertilizer minerals, salt and other mining and quarrying products n.e.c.",Agriculture and mining
+Products of meat cattle,Other industry and construction
+Products of meat pigs,Other industry and construction
+Products of meat poultry,Other industry and construction
+Meat products nec,Other industry and construction
+products of Vegetable oils and fats,Other industry and construction
+Dairy products,Other industry and construction
+Processed rice,Other industry and construction
+Sugar,Other industry and construction
+Food products nec,Other industry and construction
+Beverages,Other industry and construction
+Fish products,Other industry and construction
+Tobacco products (16),Other industry and construction
+Textiles (17),Other industry and construction
+Wearing apparel; furs (18),Other industry and construction
+Leather and leather products (19),Other industry and construction
+Wood and products of wood and cork (except furniture); articles of straw and plaiting materials (20),Other industry and construction
+"Wood material for treatment, Re-processing of secondary wood material into new wood material",Other industry and construction
+Pulp,Other industry and construction
+"Secondary paper for treatment, Re-processing of secondary paper into new pulp",Other industry and construction
+Paper and paper products,Paper products
+Printed matter and recorded media (22),Other industry and construction
+Coke Oven Coke,Energy supply
+Gas Coke,Energy supply
+Coal Tar,Energy supply
+Motor Gasoline,Energy supply
+Aviation Gasoline,Energy supply
+Gasoline Type Jet Fuel,Energy supply
+Kerosene Type Jet Fuel,Energy supply
+Kerosene,Energy supply
+Gas/Diesel Oil,Energy supply
+Heavy Fuel Oil,Energy supply
+Refinery Gas,Energy supply
+Liquefied Petroleum Gases (LPG),Energy supply
+Refinery Feedstocks,Energy supply
+Ethane,Energy supply
+Naphtha,Energy supply
+White Spirit & SBP,Energy supply
+Lubricants,Energy supply
+Bitumen,Energy supply
+Paraffin Waxes,Energy supply
+Petroleum Coke,Energy supply
+Non-specified Petroleum Products,Energy supply
+Nuclear fuel,Energy supply
+"Plastics, basic",Other industry and construction
+"Secondary plastic for treatment, Re-processing of secondary plastic into new plastic",Other industry and construction
+N-fertiliser,Other industry and construction
+P- and other fertiliser,Other industry and construction
+Chemicals nec,Other industry and construction
+Charcoal,Energy supply
+Additives/Blending Components,Energy supply
+Biogasoline,Energy supply
+Biodiesels,Energy supply
+Other Liquid Biofuels,Energy supply
+Rubber and plastic products (25),Other industry and construction
+Glass and glass products,Other industry and construction
+"Secondary glass for treatment, Re-processing of secondary glass into new glass",Other industry and construction
+Ceramic goods,Other industry and construction
+"Bricks, tiles and construction products, in baked clay",Other industry and construction
+"Cement, lime and plaster",Other industry and construction
+"Ash for treatment, Re-processing of ash into clinker",Other industry and construction
+Other non-metallic mineral products,Other industry and construction
+Basic iron and steel and of ferro-alloys and first products thereof,Other industry and construction
+"Secondary steel for treatment, Re-processing of secondary steel into new steel",Other industry and construction
+Precious metals,Other industry and construction
+"Secondary preciuos metals for treatment, Re-processing of secondary preciuos metals into new preciuos metals",Other industry and construction
+Aluminium and aluminium products,Other industry and construction
+"Secondary aluminium for treatment, Re-processing of secondary aluminium into new aluminium",Other industry and construction
+"Lead, zinc and tin and products thereof",Other industry and construction
+"Secondary lead for treatment, Re-processing of secondary lead into new lead",Other industry and construction
+Copper products,Other industry and construction
+"Secondary copper for treatment, Re-processing of secondary copper into new copper",Other industry and construction
+Other non-ferrous metal products,Other industry and construction
+"Secondary other non-ferrous metals for treatment, Re-processing of secondary other non-ferrous metals into new other non-ferrous metals",Other industry and construction
+Foundry work services,Other industry and construction
+"Fabricated metal products, except machinery and equipment (28)",Other industry and construction
+Machinery and equipment n.e.c. (29),Other industry and construction
+Office machinery and computers (30),Computers
+Electrical machinery and apparatus n.e.c. (31),Other industry and construction
+"Radio, television and communication equipment and apparatus (32)",Other industry and construction
+"Medical, precision and optical instruments, watches and clocks (33)",Other industry and construction
+"Motor vehicles, trailers and semi-trailers (34)",Other industry and construction
+Other transport equipment (35),Other industry and construction
+Furniture; other manufactured goods n.e.c. (36),Other goods (pens)
+Secondary raw materials,Other industry and construction
+"Bottles for treatment, Recycling of bottles by direct reuse",Other industry and construction
+Electricity by coal,Energy supply
+Electricity by gas,Energy supply
+Electricity by nuclear,Energy supply
+Electricity by hydro,Energy supply
+Electricity by wind,Energy supply
+Electricity by petroleum and other oil derivatives,Energy supply
+Electricity by biomass and waste,Energy supply
+Electricity by solar photovoltaic,Energy supply
+Electricity by solar thermal,Energy supply
+"Electricity by tide, wave, ocean",Energy supply
+Electricity by Geothermal,Energy supply
+Electricity nec,Energy supply
+Transmission services of electricity,Energy supply
+Distribution and trade services of electricity,Energy supply
+Coke oven gas,Energy supply
+Blast Furnace Gas,Energy supply
+Oxygen Steel Furnace Gas,Energy supply
+Gas Works Gas,Energy supply
+Biogas,Energy supply
+Distribution services of gaseous fuels through mains,Energy supply
+Steam and hot water supply services,Energy supply
+"Collected and purified water, distribution services of water (41)",Other services and waste
+Construction work (45),Other industry and construction
+"Secondary construction material for treatment, Re-processing of secondary construction material into aggregates",Other industry and construction
+"Sale, maintenance, repair of motor vehicles, motor vehicles parts, motorcycles, motor cycles parts and accessoiries",Other services and waste
+Retail trade services of motor fuel,Other services and waste
+"Wholesale trade and commission trade services, except of motor vehicles and motorcycles (51)",Other services and waste
+"Retail  trade services, except of motor vehicles and motorcycles; repair services of personal and household goods (52)",Retail trade
+Hotel and restaurant services (55),Other services and waste
+Railway transportation services,Transport
+Other land transportation services,Transport
+Transportation services via pipelines,Transport
+Sea and coastal water transportation services,Transport
+Inland water transportation services,Transport
+Air transport services (62),Transport
+Supporting and auxiliary transport services; travel agency services (63),Transport
+Post and telecommunication services (64),Other services and waste
+"Financial intermediation services, except insurance and pension funding services (65)",Other services and waste
+"Insurance and pension funding services, except compulsory social security services (66)",Other services and waste
+Services auxiliary to financial intermediation (67),Other services and waste
+Real estate services (70),Other services and waste
+Renting services of machinery and equipment without operator and of personal and household goods (71),"Business, IT and R&D services"
+Computer and related services (72),"Business, IT and R&D services"
+Research and development services (73),"Business, IT and R&D services"
+Other business services (74),"Business, IT and R&D services"
+Public administration and defence services; compulsory social security services (75),Other services and waste
+Education services (80),Other services and waste
+Health and social work services (85),Other services and waste
+Food waste for treatment: incineration,Other services and waste
+Paper waste for treatment: incineration,Other services and waste
+Plastic waste for treatment: incineration,Other services and waste
+Intert/metal waste for treatment: incineration,Other services and waste
+Textiles waste for treatment: incineration,Other services and waste
+Wood waste for treatment: incineration,Other services and waste
+Oil/hazardous waste for treatment: incineration,Other services and waste
+Food waste for treatment: biogasification and land application,Other services and waste
+Paper waste for treatment: biogasification and land application,Other services and waste
+Sewage sludge for treatment: biogasification and land application,Other services and waste
+Food waste for treatment: composting and land application,Other services and waste
+Paper and wood waste for treatment: composting and land application,Other services and waste
+Food waste for treatment: waste water treatment,Other services and waste
+Other waste for treatment: waste water treatment,Other services and waste
+Food waste for treatment: landfill,Other services and waste
+Paper for treatment: landfill,Other services and waste
+Plastic waste for treatment: landfill,Other services and waste
+Inert/metal/hazardous waste for treatment: landfill,Other services and waste
+Textiles waste for treatment: landfill,Other services and waste
+Wood waste for treatment: landfill,Other services and waste
+Membership organisation services n.e.c. (91),Other services and waste
+"Recreational, cultural and sporting services (92)",Other services and waste
+Other services (93),Other services and waste
+Private households with employed persons (95),Other services and waste
+Extra-territorial organizations and bodies,Other services and waste
