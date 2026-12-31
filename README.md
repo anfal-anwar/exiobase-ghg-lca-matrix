@@ -53,7 +53,7 @@ exiobase-ghg-lca-matrix/
 
 ## Attribution & Notes
 
-- Developed as a 3-student course project at **Politecnico di Milano** (*Energy Accounting and Impact Assessment Methods*).
+- Developed as a course project at **Politecnico di Milano** (*Energy Accounting and Impact Assessment Methods*).
 - Uses public emission-factor datasets (**UK DESNZ**) and **EXIOBASE 3.10.1** (raw multi-GB database files are excluded; only derived multipliers and scripts are versioned).
 - Course lecture slides and internal working drafts are excluded.
 
